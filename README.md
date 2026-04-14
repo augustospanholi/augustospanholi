@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hey there! 👋
 
-<!--
-**augustospanholi/augustospanholi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Augusto**, a self-taught developer from Brazil focused on building things that matter.
 
-Here are some ideas to get you started:
+I'm currently studying at **FIAP**, diving deep into **backend development with Python and Django**, while also studying **cybersecurity and application security (AppSec)**. I like understanding how things work under the hood and specially how they break.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm up to
+
+- Building backend projects with **Python + Django**
+- Studying **cybersecurity**, networking, and AppSec
+- Studying **C++, Linux, and SQL**
+
+## Tech & Tools
+
+**Languages:** Python, C++, JavaScript, HTML, CSS  
+**Backend:** Django  
+**Database:** SQL  
+**IDE:** PyCharm  
+**Other:** Git, Linux
+
+## Philosophy
+
+I treat learning like a system: **concept → examples → exercises → projects → review.**  
+No shortcuts. Just consistency and curiosity.
+
+---
+
+*Currently learning in public. If you're on a similar path, feel free to connect.*
